@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Göksan Halı</title>
-<meta name="description" content="Göksan Halı, Gaziantep. Makine halısı, el dokuma, kilim, yolluk ve özel ölçü halılar. Bizi ziyaret edin ya da WhatsApp'tan bilgi alın.">
+<meta name="description" content="Göksan Halı, Gaziantep. VETRA, HELEN ve DOKU halı koleksiyonları. Desenleri inceleyin, WhatsApp'tan bilgi alın.">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,10 +12,10 @@
 <style>
 /* VOICE refined boutique: a carpet atelier, quiet and assured
    IDEA the logo's corner brackets, used like frames on a gallery wall
-   PICTURE a large fine-line carpet laid across the stone-grey hero, drawn stroke by stroke
+   PICTURE the real collection: rugs fanned across the stone-grey hero; three collection covers and a gallery of every design
    COLOUR stone grey #d9d9d9 (the logo's own ground), near-black #151311, warm white #f7f5f1, taupe #8a8178 for quiet text
    TYPE Marcellus (matches the logo lettering) + Jost light
-   LAYOUT centred logo and line over a full-width carpet drawing; phone: logo, carpet, buttons stacked */
+   LAYOUT centred logo and line over a full-width photo of the rugs; phone: logo, photo, buttons stacked */
 :root{color-scheme:light dark;--bg:light-dark(#f7f5f1,#121110);--ink:light-dark(#151311,#ece7df);--stone:light-dark(#d9d9d9,#1f1d1b);--mute:light-dark(#6f675f,#a89f95);--line:light-dark(#cfcac2,#34302c);--dark:#151311;--paper:#ece7df}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -168,37 +168,50 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3
 .hero h1{font-size:clamp(26px,3.4vw,38px);margin:34px auto 12px;max-width:22ch}
 .hero p{max-width:54ch;margin:0 auto 28px;color:var(--mute)}
 .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-.carpet{display:block;width:100%;height:clamp(150px,22vw,280px);margin-top:clamp(36px,5vw,64px);color:var(--ink)}
-.carpet .d{stroke-dasharray:var(--l);stroke-dashoffset:var(--l);animation:draw 2.4s ease forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
+.banner{display:block;width:100%;height:clamp(220px,34vw,460px);object-fit:cover;margin-top:clamp(40px,5vw,64px)}
 </style>
 <section class="band hero" id="top">
   <div class="wrap">
     <svg class="big" role="img" aria-label="Göksan Halı"><use href="#logo"/></svg>
     <h1>Evinizin zeminine özen gösteren halılar</h1>
-    <p>Gaziantep'te makine halısından el dokumaya, kilimden özel ölçü halıya kadar seçkin bir koleksiyon. Bizi ziyaret edin ya da WhatsApp'tan bilgi alın.</p>
+    <p>VETRA, HELEN ve DOKU koleksiyonlarında sakin tonlar, ince dokular ve zamansız desenler. Bizi ziyaret edin ya da WhatsApp'tan bilgi alın.</p>
     <div class="cta"><a class="btn" href="#koleksiyon">Koleksiyonu keşfet</a><a class="btn ghost js-wa" href="#" target="_blank" rel="noopener">WhatsApp'tan yazın</a></div>
   </div>
-  <svg class="carpet" id="carpet" aria-hidden="true" preserveAspectRatio="xMidYMax meet"></svg>
+  <img class="banner" src="img/k/banner.webp" alt="Göksan Halı koleksiyonundan halılar" width="2000" height="958" fetchpriority="high">
 </section>
 
 <style>
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:end;margin-bottom:44px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:40px;align-items:end;margin-bottom:40px}
 .intro p{margin:0;color:var(--mute);max-width:52ch}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.col{padding:30px 28px 34px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);display:grid;gap:10px;align-content:start}
-.col svg{width:100%;max-width:200px;height:96px;color:var(--ink);margin-bottom:8px}
-.col h3{font-size:24px}
-.col p{margin:0;color:var(--mute);font-size:16px}
-.note{font-size:14px;color:var(--mute);margin:20px 0 0}
-@media(max-width:860px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.intro{grid-template-columns:minmax(0,1fr);gap:14px}}
-@media(max-width:540px){.cols{grid-template-columns:minmax(0,1fr)}}
+.covers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.cover{display:block;text-decoration:none;color:inherit}
+.cover .img{position:relative;overflow:hidden;aspect-ratio:1/1;background:var(--stone)}
+.cover img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.cover:hover img{transform:scale(1.04)}
+.cover .img::before,.cover .img::after{content:"";position:absolute;width:44px;height:44px;border:0 solid #fff;z-index:1}
+.cover .img::before{top:14px;left:14px;border-top-width:2px;border-left-width:2px}
+.cover .img::after{bottom:14px;right:14px;border-bottom-width:2px;border-right-width:2px}
+.cover h3{font-size:28px;letter-spacing:.14em;margin:18px 0 4px}
+.cover p{margin:0;color:var(--mute);font-size:16px}
+.cover span{display:inline-block;margin-top:10px;font-size:14px;letter-spacing:.08em;border-bottom:1px solid currentColor}
+.coll{margin-top:clamp(56px,7vw,96px);scroll-margin-top:90px}
+.coll header{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:22px}
+.coll h3{font-size:clamp(28px,3vw,36px);letter-spacing:.14em}
+.coll header p{margin:0;color:var(--mute);font-size:16px;max-width:60ch}
+.designs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px}
+.dz{border:0;padding:0;background:none;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.dz img{display:block;width:100%;height:auto;aspect-ratio:947/1258;object-fit:cover;background:var(--stone);transition:opacity .2s}
+.dz:hover img{opacity:.85}
+.dz:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.dz small{display:block;margin-top:8px;font-size:14px;letter-spacing:.06em;color:var(--mute)}
+@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr);gap:14px}.covers{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.cover h3{font-size:20px}.cover p{display:none}}
+@media(max-width:540px){.covers{grid-template-columns:minmax(0,1fr)}.cover .img{aspect-ratio:16/10}.cover p{display:block}.designs{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
 </style>
 <section class="band" id="koleksiyon">
   <div class="wrap">
-    <div class="intro"><h2>Koleksiyonlarımız</h2><p>Her biri farklı bir ihtiyaç için seçildi. Ürünlerimizi yerinde inceleyebilir, renk ve ebat seçenekleri için bize yazabilirsiniz.</p></div>
-    <div class="cols" id="cols"></div>
-    <p class="note">Koleksiyon başlıkları örnektir; firmanın gerçek ürün gruplarına göre düzenlenecektir.</p>
+    <div class="intro"><h2>Koleksiyonlarımız</h2><p>Sakin tonlar, ince dokular ve zamansız desenler. Her koleksiyonu inceleyin, beğendiğiniz desen için renk, ebat ve stok bilgisini WhatsApp'tan sorun.</p></div>
+    <div class="covers" id="covers"></div>
+    <div id="colls"></div>
   </div>
 </section>
 
@@ -264,6 +277,38 @@ a:focus-visible,.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3
 </section>
 
 <style>
+dialog{border:0;padding:0;width:min(1180px,96vw);max-height:94vh;background:var(--bg);color:var(--ink);overflow:auto}
+dialog::backdrop{background:#0e0d0cd9}
+.lb{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.lb .main{background:var(--stone);aspect-ratio:1/1;max-height:88vh;width:100%}
+.lb .main img{width:100%;height:100%;object-fit:cover;display:block}
+.lb aside{padding:clamp(22px,3vw,40px);display:grid;gap:16px;align-content:start}
+.lb h3{font-size:30px;letter-spacing:.12em}
+.lb aside p{margin:0;color:var(--mute)}
+.thumbs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.thumbs button{border:1px solid var(--line);padding:0;background:var(--stone);cursor:pointer;aspect-ratio:1/1}
+.thumbs button[aria-pressed=true]{border-color:var(--ink);outline:1px solid var(--ink)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.nav2{display:flex;gap:10px;flex-wrap:wrap}
+.nav2 .btn{flex:1}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--bg);color:var(--ink);font-size:24px;cursor:pointer;z-index:2}
+@media(max-width:760px){.lb{grid-template-columns:minmax(0,1fr)}.lb .main{max-height:60vh}}
+</style>
+<dialog id="lb" aria-labelledby="lbT">
+  <button class="x" id="lbX" aria-label="Kapat">×</button>
+  <div class="lb">
+    <div class="main"><img id="lbImg" alt=""></div>
+    <aside>
+      <h3 id="lbT"></h3>
+      <p id="lbD"></p>
+      <div class="thumbs" id="lbThumbs" role="group" aria-label="Görseller"></div>
+      <a class="btn" id="lbWa" href="#" target="_blank" rel="noopener">Bu desen için WhatsApp'tan bilgi al</a>
+      <div class="nav2"><button class="btn ghost" id="lbP">Önceki</button><button class="btn ghost" id="lbN">Sonraki</button></div>
+    </aside>
+  </div>
+</dialog>
+
+<style>
 footer{background:var(--dark);color:#a89f95;font-size:14px}
 footer .wrap{display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;align-items:center}
 footer svg{width:110px;height:52px;color:var(--paper)}
@@ -281,13 +326,10 @@ footer a{color:var(--paper);text-decoration:none}
 {
 /* ---- AYARLAR ---- */
 const WHATSAPP = "905550000000"; // başında 90, boşluksuz
-const KOLEKSIYON = [
-  {ad:"Makine Halısı",yazi:"Salon ve oturma odaları için yoğun dokulu, kolay temizlenen modeller.",d:"madalyon"},
-  {ad:"El Dokuma",yazi:"Geleneksel motifler, doğal iplikler; nesilden nesile kullanılacak halılar.",d:"el"},
-  {ad:"Kilim",yazi:"İnce dokuma, iki yüzlü kullanılabilen, motifli ve hafif kilimler.",d:"kilim"},
-  {ad:"Yolluk",yazi:"Koridor ve mutfak için, metre ile kesilebilen kaymaz tabanlı yolluklar.",d:"yolluk"},
-  {ad:"Çocuk Halısı",yazi:"Yumuşak, kaymaz tabanlı ve kolay yıkanabilen çocuk odası halıları.",d:"cocuk"},
-  {ad:"Özel Ölçü",yazi:"Odanızın ölçüsüne göre kesim ve kenar işlemi ile size özel halı.",d:"olcu"}
+const KOLEKSIYONLAR = [
+  {ad:"VETRA",kod:"vetra",adet:11,yazi:"Fildişi, krem ve vizon tonlarında; ince dokulu, yumuşak geçişli modern desenler."},
+  {ad:"HELEN",kod:"helen",adet:6,yazi:"Krem, bej ve gri tonlarda soyut ve geometrik desenler, saçaklı kenar detayıyla."},
+  {ad:"DOKU",kod:"doku",adet:6,yazi:"Gri ve bej tonlarda, kabartma etkili çizgisel ve geometrik dokular."}
 ];
 /* ---- AYARLAR SONU ---- */
 const $=s=>document.querySelector(s);
@@ -296,37 +338,28 @@ const wa="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent("Merhaba, goksanh
 for(const a of document.querySelectorAll(".js-wa"))a.href=wa;
 $("#yil").textContent=new Date().getFullYear();
 
-const S='fill="none" stroke="currentColor" stroke-width="1.2" vector-effect="non-scaling-stroke"';
-const fringe=(x,y,h,n,step)=>Array.from({length:n},(_,i)=>`<line x1="${x}" y1="${y+i*step}" x2="${x-h}" y2="${y+i*step}"/>`).join("");
-function icon(t){
-  let w=200,h=96,g="";
-  const r=(x,y,a,b)=>`<rect x="${x}" y="${y}" width="${a}" height="${b}"/>`;
-  if(t==="yolluk"){g=r(14,34,172,28)+r(20,39,160,18)+Array.from({length:5},(_,i)=>`<path d="M${40+i*30} 48l9-7 9 7-9 7z"/>`).join("")+fringe(14,36,7,4,8)+fringe(193,36,7,4,8);}
-  else if(t==="olcu"){g=r(44,16,112,64)+`<path d="M44 88h112M44 84v8M156 84v8M166 16v64M162 16h8M162 80h8"/><path d="M80 48h40M100 34v28" stroke-dasharray="3 4"/>`;}
-  else if(t==="cocuk"){g=`<rect x="44" y="16" width="112" height="64" rx="10"/>`+[0,1,2].map(i=>`<path d="M${70+i*10} 66a${30-i*10} ${30-i*10} 0 0 1 ${60-i*20} 0"/>`).join("")+`<circle cx="66" cy="32" r="6"/>`;}
-  else if(t==="kilim"){g=r(44,16,112,64)+[0,1,2,3].map(r2=>Array.from({length:4},(_,i)=>`<path d="M${46+i*28} ${30+r2*14}l12-6 12 6-12 6z"/>`).join("")).join("");}
-  else if(t==="el"){g=r(44,16,112,64)+r(52,24,96,48)+`<path d="M100 28l26 20-26 20-26-20z"/><path d="M100 38l13 10-13 10-13-10z"/>`+fringe(44,18,8,8,8)+fringe(164,18,8,8,8);}
-  else {g=r(44,16,112,64)+r(52,24,96,48)+`<ellipse cx="100" cy="48" rx="26" ry="16"/><ellipse cx="100" cy="48" rx="12" ry="7"/>`+[[60,32],[140,32],[60,64],[140,64]].map(([x,y])=>`<path d="M${x} ${y-5}l5 5-5 5-5-5z"/>`).join("");}
-  return `<svg viewBox="0 0 ${w} ${h}" aria-hidden="true"><g ${S}>${g}</g></svg>`;
-}
-$("#cols").innerHTML=KOLEKSIYON.map(k=>`<div class="col">${icon(k.d)}<h3>${esc(k.ad)}</h3><p>${esc(k.yazi)}</p></div>`).join("");
+const pad=n=>String(n).padStart(2,"0");
+const img=(k,n,t)=>`img/k/${k}-${pad(n)}-${t}.webp`;
+$("#covers").innerHTML=KOLEKSIYONLAR.map(c=>`<a class="cover" href="#${c.kod}"><div class="img"><img src="img/k/${c.kod}-kapak.webp" alt="${esc(c.ad)} koleksiyonu" loading="lazy" width="900" height="906"></div><h3>${esc(c.ad)}</h3><p>${esc(c.yazi)}</p><span>${c.adet} desen</span></a>`).join("");
+$("#colls").innerHTML=KOLEKSIYONLAR.map((c,ci)=>`<div class="coll" id="${c.kod}"><header><h3>${esc(c.ad)}</h3><p>${esc(c.yazi)}</p></header><div class="designs">${Array.from({length:c.adet},(_,i)=>`<button class="dz" data-c="${ci}" data-i="${i+1}"><img src="${img(c.kod,i+1,"t")}" alt="${esc(c.ad)} desen ${i+1}" loading="lazy" width="480" height="638"><small>${esc(c.ad)} · ${i+1}</small></button>`).join("")}</div></div>`).join("");
 
-/* Kahraman: ince çizgili, perspektifte serili halı */
-function carpet(){
-  const s=$("#carpet"),W=s.clientWidth||1200,H=s.clientHeight||260;
-  const bw=Math.min(W*0.9,1100),tw=bw*0.72,cx=W/2,top=8,bot=H-2;
-  const P=(u,v)=>{const y=top+(bot-top)*v,half=(tw+(bw-tw)*v)/2;return [cx-half+2*half*u,y];};
-  const quad=(u0,v0,u1,v1)=>{const a=[P(u0,v0),P(u1,v0),P(u1,v1),P(u0,v1)];return "M"+a.map(p=>p.map(n=>n.toFixed(1)).join(" ")).join("L")+"Z";};
-  const dia=(u,v,du,dv)=>{const a=[P(u,v-dv),P(u+du,v),P(u,v+dv),P(u-du,v)];return "M"+a.map(p=>p.map(n=>n.toFixed(1)).join(" ")).join("L")+"Z";};
-  let p=[quad(0,0,1,1),quad(.04,.08,.96,.92),quad(.075,.15,.925,.85),dia(.5,.5,.16,.3),dia(.5,.5,.09,.17),dia(.5,.5,.035,.07)];
-  for(const [u,v] of [[.2,.32],[.8,.32],[.2,.68],[.8,.68]])p.push(dia(u,v,.035,.09));
-  for(let i=0;i<14;i++){const u=.1+i*.8/13;p.push(dia(u,.115,.012,.025),dia(u,.885,.012,.025));}
-  let fr="";const n=Math.round(bw/12);
-  for(let i=0;i<=n;i++){const u=i/n;const [x0,y0]=P(u,0),[x1,y1]=P(u,1);fr+=`<line x1="${x0.toFixed(1)}" y1="${y0}" x2="${x0.toFixed(1)}" y2="${y0-6}"/>`;}
-  s.setAttribute("viewBox",`0 0 ${W} ${H}`);
-  s.innerHTML=`<g fill="none" stroke="currentColor" stroke-width="1.1">${p.map(d=>`<path class="d" style="--l:3000" d="${d}"/>`).join("")}${fr}</g>`;
+const lb=$("#lb");let cur={c:0,i:1,v:"o"};
+function show(){
+  const c=KOLEKSIYONLAR[cur.c];
+  $("#lbT").textContent=`${c.ad} · ${cur.i}`;
+  $("#lbD").textContent=c.yazi;
+  $("#lbImg").src=img(c.kod,cur.i,cur.v);$("#lbImg").alt=`${c.ad} desen ${cur.i}`;
+  const vs=[["o","Ortamda"],["t","Halının tamamı"],["d","Doku detayı"]];
+  $("#lbThumbs").innerHTML=vs.map(([v,l])=>`<button data-v="${v}" aria-pressed="${v===cur.v}" aria-label="${l}"><img src="${img(c.kod,cur.i,v)}" alt=""></button>`).join("");
+  $("#lbWa").href="https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(`Merhaba, ${c.ad} koleksiyonundaki ${cur.i} numaralı desen hakkında bilgi almak istiyorum.`);
 }
-const ro=new ResizeObserver(carpet);ro.observe($("#carpet"));
+function step(d){const c=KOLEKSIYONLAR[cur.c];cur.i+=d;if(cur.i>c.adet){cur.c=(cur.c+1)%KOLEKSIYONLAR.length;cur.i=1}else if(cur.i<1){cur.c=(cur.c+KOLEKSIYONLAR.length-1)%KOLEKSIYONLAR.length;cur.i=KOLEKSIYONLAR[cur.c].adet}cur.v="o";show();}
+$("#colls").addEventListener("click",e=>{const b=e.target.closest(".dz");if(!b)return;cur={c:+b.dataset.c,i:+b.dataset.i,v:"o"};show();if(lb.showModal)lb.showModal();else lb.setAttribute("open","");});
+$("#lbThumbs").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;cur.v=b.dataset.v;show();});
+$("#lbP").addEventListener("click",()=>step(-1));$("#lbN").addEventListener("click",()=>step(1));
+$("#lbX").addEventListener("click",()=>lb.close());
+lb.addEventListener("click",e=>{if(e.target===lb)lb.close();});
+lb.addEventListener("keydown",e=>{if(e.key==="ArrowRight")step(1);if(e.key==="ArrowLeft")step(-1);});
 }
 </script>
 </body>
